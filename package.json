@@ -17,7 +17,7 @@
   "dependencies": {
     "@chromatic-com/storybook": "^3.2.6",
     "@flock/wirespec": "0.14.3",
-    "@pact-foundation/pact": "^15.0.1",
+    "@pact-foundation/pact": "^17.1.4",
     "@storybook/addon-essentials": "^8.4.7",
     "@storybook/csf": "^0.1.13",
     "@storybook/experimental-addon-test": "^8.6.12",
